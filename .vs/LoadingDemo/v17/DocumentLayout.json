@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\loadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:loadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|c:\\users\\admin\\documents\\visual studio 2022\\loadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB0CF586-A83C-4E55-B8DC-FF3B084F3330}|LoadingDemo.csproj|solutionrelative:models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadingDemo.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:23:52.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadingDemo.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T06:23:19.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:22:06.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T06:21:08.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HCADbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HCADbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeToolTip": "Data\\HCADbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:18:56.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoadingDemo",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\LoadingDemo.csproj",
+              "RelativeDocumentMoniker": "LoadingDemo.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\LoadingDemo.csproj",
+              "RelativeToolTip": "LoadingDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T06:17:51.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "Models\\Shift.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Models\\Shift.cs",
+              "RelativeToolTip": "Models\\Shift.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:16:38.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Nurse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Models\\Nurse.cs",
+              "RelativeDocumentMoniker": "Models\\Nurse.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Visual Studio 2022\\LoadingDemo\\Models\\Nurse.cs",
+              "RelativeToolTip": "Models\\Nurse.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:15:58.43Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
